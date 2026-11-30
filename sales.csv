@@ -1,0 +1,9 @@
+Product,Category,Region,Units,Sales
+Laptop,Electronics,North,5,250000
+Phone,Electronics,South,12,180000
+Chair,Furniture,East,20,24000
+Table,Furniture,West,8,32000
+Headphones,Electronics,North,15,30000
+Keyboard,Electronics,South,18,27000
+Desk,Furniture,East,6,42000
+Monitor,Electronics,West,9,99000
